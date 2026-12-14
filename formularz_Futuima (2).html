@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz ucznia</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+            <tr>
+                <td colspan="2" align="center">
+                    <h1>🎓 Formularz ucznia</h1>
+                    <h3>Podaj swoje dane</h3>
+                </td>
+            </tr>
+            <tr>
+                <td width="52%" valign="top">
+                    <table border="0" cellpadding="5" cellspacing="0" width="100%">
+                        <tr>
+                            <td width="35" valign="top">♙</td>
+                            <td>
+                                <label for="imie">Imię:</label><br>
+                                <input type="text" id="imie" name="imie" value="Volodymyr" size="45">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">▤</td>
+                            <td>
+                                <label for="nazwisko">Nazwisko:</label><br>
+                                <input type="text" id="nazwisko" name="nazwisko" value="Futuima" size="45">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">▤</td>
+                            <td>
+                                <label for="klasa">Klasa:</label><br>
+                                <input type="text" id="klasa" name="klasa" value="2f" size="15">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">♧</td>
+                            <td>
+                                <label for="grupa">Grupa:</label><br>
+                                <input type="text" id="grupa" name="grupa" value="2" size="15">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">▦</td>
+                            <td>
+                                <label for="data">Data urodzenia:</label><br>
+                                <input type="date" id="data" name="data" value="2010-02-15">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">🎨</td>
+                            <td>
+                                <label for="kolor">Kolor ulubiony:</label><br>
+                                <select id="kolor" name="kolor">
+                                    <option value="czarny" selected>⚫ Czarny</option>
+                                    <option value="bialy">Biały</option>
+                                    <option value="czerwony">Czerwony</option>
+                                    <option value="niebieski">Niebieski</option>
+                                    <option value="zielony">Zielony</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="48%" valign="top">
+                    <table border="0" cellpadding="5" cellspacing="0" width="100%">
+                        <tr>
+                            <td width="35" valign="top">📖</td>
+                            <td>
+                                <label for="przedmiot">Przedmiot:</label><br>
+                                <select id="przedmiot" name="przedmiot">
+                                    <option selected>Programowanie</option>
+                                    <option>Matematyka</option>
+                                    <option>Język polski</option>
+                                    <option>Informatyka</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">&lt;/&gt;</td>
+                            <td>
+                                Czy lubisz programować?<br>
+                                <input type="checkbox" id="tak" name="programowanie" value="tak" checked>
+                                <label for="tak">Tak</label><br>
+                                <input type="checkbox" id="nie" name="programowanie" value="nie">
+                                <label for="nie">Nie</label><br>
+                                <input type="checkbox" id="nie-wiem" name="programowanie" value="nie-wiem">
+                                <label for="nie-wiem">Nie wiem</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top">☆</td>
+                            <td>
+                                Zainteresowania:
+                                <table border="1" cellpadding="7" cellspacing="0" width="100%">
+                                    <tr>
+                                        <td>
+                                            <input type="checkbox" id="hulajnoga" name="zainteresowania" value="hulajnoga" checked>
+                                            <label for="hulajnoga">Hulajnoga elektryczna</label><br>
+                                            <input type="checkbox" id="gry" name="zainteresowania" value="gry" checked>
+                                            <label for="gry">Gry komputerowe</label><br>
+                                            <input type="checkbox" id="spacer" name="zainteresowania" value="spacer" checked>
+                                            <label for="spacer">Spacerowanie z kolegami</label>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button type="reset">⟳ &nbsp; Reset</button>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <button type="submit">➤ &nbsp; Wyślij</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
